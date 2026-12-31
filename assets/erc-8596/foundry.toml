@@ -1,0 +1,15 @@
+# Run from this folder: forge install foundry-rs/forge-std --no-git, then forge test.
+[profile.default]
+src = "."
+test = "test"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.28"
+evm_version = "prague"
+optimizer = true
+optimizer_runs = 200
+remappings = ["forge-std/=lib/forge-std/src/"]
+gas_limit = "18446744073709551615"
+
+[fuzz]
+runs = 256
